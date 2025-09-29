@@ -1,0 +1,21 @@
+package org.example;
+import java.util.ArrayList;
+import java.util.HashMap;
+
+public class Main {
+    private static HashMap<String, ArrayList<Emprunt>> lecteursEmprunts = new HashMap<>();
+    public static void main(String[] args) {
+
+        ArrayList<Emprunt> EmpruntAlice = new ArrayList<>();
+        EmpruntAlice.add(new Emprunt("Harry Potter", "(01/09/2023"));
+        EmpruntAlice.add(new Emprunt("Le Petit Prince","(05/09/2023)"));
+
+        ArrayList<Emprunt> EmpruntBob = new ArrayList<>();
+        EmpruntBob.add(new Emprunt("1984", "(03/09/2023"));
+        EmpruntBob.add(new Emprunt("Les Misérables", "(07/09/2023)"));
+
+        ArrayList<Emprunt> EmpruntCharlie = new ArrayList<>();
+        EmpruntCharlie.add(new Emprunt("Le Seigneur des Anneaux", "(02/09/2023)"));
+    }
+
+}
