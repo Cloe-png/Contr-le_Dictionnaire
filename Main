@@ -22,7 +22,7 @@ public class Main {
         lecteursEmprunts.get(nomLecteur).add(emp);
         } else {
             ArrayList<Emprunt> emprunt = new ArrayList<>();
-            emprunt.add();
+            emprunt.add(emp);
             lecteursEmprunts.put(nomLecteur, emprunt);
         }
     }
