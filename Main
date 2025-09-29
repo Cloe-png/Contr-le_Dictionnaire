@@ -6,6 +6,8 @@ public class Main {
     private static HashMap<String, ArrayList<Emprunt>> lecteursEmprunts = new HashMap<>();
     public static void main(String[] args) {
 
+        // 2 - Création de la HashMap
+
         ArrayList<Emprunt> EmpruntAlice = new ArrayList<>();
         EmpruntAlice.add(new Emprunt("Harry Potter", "(01/09/2023"));
         EmpruntAlice.add(new Emprunt("Le Petit Prince","(05/09/2023)"));
@@ -17,5 +19,45 @@ public class Main {
         ArrayList<Emprunt> EmpruntCharlie = new ArrayList<>();
         EmpruntCharlie.add(new Emprunt("Le Seigneur des Anneaux", "(02/09/2023)"));
     }
+    // 3 - Afficher les emprunts d'un lecteur
+    public void empruntsLecteur (String nom) {
+        if (lecteursEmprunts.containsKey(nom)){
+            System.out.println("Emprunt" + nom);
 
-}
+        } else {
+            System.out.println("L'emprunt de " + nom + "n'existe pas.");
+        }
+    }
+    // 4 - Ajouter un nouvel emprunt
+        public void ajouterEmprunt (String nomLecteur, Emprunt emp) {
+        if (lecteursEmprunts.containsKey(nomLecteur)) {
+        lecteursEmprunts.get(nomLecteur).add(emp);
+        } else {
+            ArrayList<Emprunt> emprunt = new ArrayList<>();
+            emprunt.add(emp);
+            lecteursEmprunts.put(nomLecteur, emprunt);
+        }
+    }
+    // 5 - Mettre à jour une date d'emprunt (Pas finis)
+    public void majDate(String nomLecteur, Emprunt emp, String nouvelleDate) {
+        if (lecteursEmprunts.containsKey(nomLecteur)) {
+
+        }
+        // 6 - Compter les emprunts d'un lecteur (Pas finis)
+        public void compterEmprunts(String nom){
+            if (lecteursEmprunts.containsKey(nom)){
+                ArrayList<Emprunt> emprunt = lecteursEmprunts.get(nom);
+                int total = 0;
+            }
+        }
+        // 7 - Trouver le lecteur le plus emprunteur (Pas finis)
+        public static String trouverPlusGrosLecteur(){
+            String plusGrosLecteur = null;
+            int nb_emprunt = 0;
+        }
+        }
+        // BONUS
+    public void quiAEmprunte (String titre){
+        
+      }
+    }
