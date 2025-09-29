@@ -17,5 +17,13 @@ public class Main {
         ArrayList<Emprunt> EmpruntCharlie = new ArrayList<>();
         EmpruntCharlie.add(new Emprunt("Le Seigneur des Anneaux", "(02/09/2023)"));
     }
-
+        public void ajouterEmprunt (String nomLecteur, Emprunt emp) {
+        if (lecteursEmprunts.containsKey(nomLecteur)) {
+        lecteursEmprunts.get(nomLecteur).add(emp);
+        } else {
+            ArrayList<Emprunt> emprunt = new ArrayList<>();
+            emprunt.add();
+            lecteursEmprunts.put(nomLecteur, emprunt);
+        }
+    }
 }
