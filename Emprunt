@@ -1,0 +1,25 @@
+package org.example;
+class Emprunt {
+    @Override
+    public String toString() {
+        return "Emprunt{" +
+                "date='" + date + '\'' +
+                '}';
+    }
+
+    public Emprunt(String titre, String date) {
+        this.titre = titre;
+        this.date = date;
+    }
+
+    public String getTitre() {
+        return titre;
+    }
+
+    public String getDate() {
+        return date;
+    }
+
+    private String titre;
+    private String date;
+}
